@@ -1,0 +1,4 @@
+name=Lordran Map
+version=1.0.4
+beta=0
+lines=ways8.nav

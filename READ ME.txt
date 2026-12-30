@@ -1,0 +1,57 @@
+Lordran Map 1.0.4
+A map, a minimap and a quest guide for DARK SOULS: REMASTERED
+
+This is the first version. If something is wrong, please report it (see below).
+
+
+HOW TO START
+1. Unpack the whole zip into a folder of its own, not into the folder of the game. The program and the folders "maps" and "scripts" have to stay together.
+2. Start "Lordran Map.exe". A small sign appears next to the clock.
+3. Start the game.
+4. In the game press the left stick for the map.
+
+You need Windows 10 or 11 (64 bit). Please play offline: the game stands still while the map is open.
+If the game runs in full screen, set it to windowed once. The program makes it borderless by itself, so the map can lie over it.
+
+
+BUTTONS                      Xbox            PlayStation     Keyboard
+Open the map                 left stick      L3              M
+Next / last section          RB / LB         R1 / L1         E / Q
+Move the map                 left stick      left stick      W A S D
+Turn and tilt                right stick     right stick     J L / I K
+Flat again                   RS              R3              R
+Zoom in / out                RT / LT         R2 / L2         X / Z
+Floor up / down              D-pad           D-pad           Up / Down
+Next marker                  D-pad right     D-pad right     Right
+Line to a marker, on / off   X               Square          F
+Choose / change something    A               Cross           Enter
+Back to where you are        Y               Triangle        Tab
+Show small things too        Menu            Options         V
+Close                        B               Circle          Esc
+
+The texts on the map show the keys when you use the keyboard, and the buttons when you use a controller. Xbox or PlayStation names: Map Settings, Controller.
+On keyboards with other letters (French, for example) use the keys in the same places. The map shows you the right letters.
+While the map is open, these keys belong to it and don't reach the game. All other keys work as always, and nothing you type is saved.
+
+
+WHAT IT SHOWS
+- Area Map: every floor, everything that is still there, and where the ways out lead.
+- A line to any marker, on the map, on the minimap and on the ground in the game.
+- Quests: only people whose area you have reached, and only their next step.
+- Your Path: the main path, your next step and the optional areas.
+- Collection: what is still missing in each area you have reached.
+
+
+REPORT A PROBLEM
+In the game: open the map, go to Map Settings, choose what is wrong under "Report a problem".
+It writes a file into the folder "reports" next to the program. Please attach that file on the Nexus page and write one sentence about what is wrong. A picture helps too.
+The file holds where you stand, what you carry, how far the game is and your map settings. It does not hold your name or your save file, and nothing is ever sent by itself.
+
+
+WHAT IT DOES TO YOUR GAME
+It only reads the game while it runs. It changes nothing in the game, no file and no save, and it never goes online.
+Everything it writes stays in its own folder (settings, log, reports). To remove it, close it (right-click its sign next to the clock) and delete the folder.
+
+
+The program was made with the help of AI. The licenses of what it is built with are in "licenses.txt".
+This is a fan project. It has nothing to do with FromSoftware or Bandai Namco. DARK SOULS belongs to its owners.
